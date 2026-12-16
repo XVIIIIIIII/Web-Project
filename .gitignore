@@ -1,0 +1,5 @@
+.tools/
+backend/.env
+backend/database/*.sqlite*
+backend/vendor/
+frontend/node_modules/
